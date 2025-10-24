@@ -1,0 +1,88 @@
+/* this box one we applying css */
+.box1{ 
+    border: 2px solid blue;
+    width: 80%;
+    gap: 5vw;
+    margin-bottom: 10px;
+
+}
+#gbpw { /* porfilio and welcome msg css*/
+    display: flex;
+    gap: 5vw;
+    align-items: center;
+    width: 100%;
+}
+#hi { /* about and img */
+    display: flex;
+    gap: 5vw;
+    align-items: center;
+    width: 100%;
+
+}
+#abtxt {
+    text-align: left;
+    text-wrap: inherit;
+}
+
+
+#portfilo,#abme {
+
+    text-align: left;
+    color: rgb(255, 0, 0);
+    
+}
+
+/* about and img */
+#img {
+    height: 100px;
+    width: 100px;
+    border: 15px solid white;
+    border-radius: 50%;
+}
+
+
+/* box 2 */
+
+#box2 {
+    border: 2px solid blueviolet;
+    padding: 1vw;
+    margin-bottom: 5%;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: large;
+
+
+}
+/* box 3 */
+.box3 {
+    width: 100vw;               /* fill viewport width */
+    box-sizing: border-box;
+    padding: 12px;              /* keeps content inside screen */
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x mandatory; /* snap cards into view */
+}
+
+/* each card should not shrink and should snap */
+.card {
+    flex: 0 0 auto;            /* keep card width, no shrinking */
+    min-width: 250px;
+    min-height: 250px;
+    background-color: lightslategray;
+    border: 2px solid honeydew;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;    /* stack content vertically */
+    gap: 8px;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    padding: 12px;
+    scroll-snap-align: center; /* center card when scrolled */
+}
+.card-img {
+    height: 100px;
+    width: 100px;
+}
